@@ -1,13 +1,26 @@
 [![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/ethereum/documentation)
 [![Sharding](https://img.shields.io/badge/gitter-sharding-4AB495.svg)](https://gitter.im/ethereum/sharding)
 
-### Simple summary of sharding
+> Sharding is the planned scaling approach for Ethereum, and involves splitting the blockchain into shards.
 
-Sharding involves adding new shard chains to the main Ethereum blockchain, so that a computer doesn't have to download and compute every transaction in the history of the blockchain in order to make a new transaction or otherwise participate in securing and using Ethereum. Another way to express this is to partition the state into multiple shards that are handled in parallel by different subsets of securing participants, aka securitors (which include notaries, proposers and validators)[[1]](https://eprint.iacr.org/2017/406.pdf). The primary goal is a massive scalability improvement, potentially exponential in phase 6 of the [roadmap](https://github.com/ethereum/wiki/wiki/Sharding-roadmap). Quadratic sharding involves having shards at a depth of at most 1 from the main chain, that is, there are no shards within a shard, or a manager shard managing sub-shards; whereas exponential sharding has shards within shards, recursively.
+Sharding involves adding new shard chains to the main Ethereum blockchain, so that a computer doesn't have to download and compute every transaction in the history of the blockchain in order to make a new transaction, or otherwise participate in securing and using Ethereum. Another way to express this is to partition the state into multiple shards that are handled in parallel by different subsets of securing participants, aka securitors (which include notaries, proposers and validators)[[1]](https://eprint.iacr.org/2017/406.pdf). The primary goal is a massive scalability improvement, potentially exponential in phase 6 of the [roadmap](https://github.com/ethereum/wiki/wiki/Sharding-roadmap). Quadratic sharding involves having shards at a depth of at most 1 from the main chain, that is, there are no shards within a shard, or a manager shard managing sub-shards; whereas exponential sharding has shards within shards, recursively.
 
 Each one of the shards (likely 100 live in phase 1) will have as high a capacity (and likely more with phase 1) than the current existing Ethereum chain. A smart contract will exist on the main chain, called the sharding manager contract, which manages how data and transactions in shards are accepted as valid by the main chain, via notaries voting on the validity and data availability of collations (collections of data and transactions, analogous to blocks, but where they occur more frequently than blocks) in shards, and proposers proposing blobs (analogous to transactions but without execution in [phase 1](https://github.com/ethereum/wiki/wiki/Sharding-roadmap)) which are collected into collations.
 
-### Information
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
++<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+- [Information](#information)
+- [Implementations](#implementations)
+- [Independent research](#independent-research)
+- [Grant program](#grant-program)
+- [Alternative scaling approaches to sharding](#alternative-scaling-approaches-to-sharding)
+- [Glossary](#glossary)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Information
 
 For information on sharding, refer to (sorted roughly from the most recent information to less recent):
 - a summary [here](https://twitter.com/sinahab/status/992755776765792256);
@@ -22,7 +35,7 @@ For information on sharding, refer to (sorted roughly from the most recent infor
 - [Wiki: ethresear.ch Sharding Compendium](https://github.com/ethereum/wiki/wiki/Wiki:-ethresear.ch-Sharding-Compendium)
 - [Sharding phase 1 spec](https://ethresear.ch/t/sharding-phase-1-spec/1407) (outdated)
 
-### Implementations
+# Implementations
 Implementations under development include:
 - [sharding utils](https://github.com/ethereum/sharding): has the sharding manager contract and interfaces.
 - py-evm/Trinity: [Gitter](https://gitter.im/ethereum/py-evm), [Github: sharding](https://github.com/ethereum/py-evm/tree/sharding), [Github: Trinity](https://github.com/ethereum/py-evm/tree/trinity). Trinity is the planned/under development EVM that will run a node and network.
@@ -31,17 +44,17 @@ Implementations under development include:
 - Nimbus ([doc](https://docs.google.com/document/d/14u65XVNLOd83cq3t7wNC9UPweZ6kPWvmXwRTWWn0diQ/edit#)): an implementation in Nim which compiles to C, and would be good for integrating with [Hera](https://github.com/ewasm/hera), an eWASM implementation in C++. Developed by Status, they are looking to support mobile phones.
 - [PegaSys](https://twitter.com/PegasysEng) (ConsenSys): developing a client that is targeted for enterprise users.
 
-### Independent research
+# Independent research
 - Cambridge Army, @maxc on https://ethresear.ch, working on reducing the number of rounds of interactive verification e.g. with execution tracing, parallelism, or breaking up a transaction into smaller ones if a certain number of steps of verification have been reached.
 
-### Grant program
+# Grant program
 
 https://blog.ethereum.org/2018/01/02/ethereum-scalability-research-development-subsidy-programs/
 
-### Alternative scaling approaches to sharding
+# Alternative scaling approaches to sharding
 
 Moved to https://github.com/ethereum/wiki/wiki/Alternative-blockchains,-randomness,-economics,-and-other-research-topics.
 
-### Glossary
+# Glossary
 
 Enshrined-in-consensus: see https://ethresear.ch/t/sharding-phase-1-spec-retired/1407/18.

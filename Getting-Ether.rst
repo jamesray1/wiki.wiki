@@ -1,4 +1,6 @@
-[![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/ethereum/documentation)
+This page has moved to https://github.com/ethereum/wiki/wiki/Getting-Ether.
+
+<!--[![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/ethereum/documentation)
 
 Note that you should only buy Ether (or any cryptocurrency except for stable ones like DAI or USDT) with risk capital, i.e. money that you can afford to lose, because of the volatile nature of Ether.
 
@@ -126,3 +128,4 @@ Online wallets, paper wallets, and cold storage
     * `A laymen's intro into brute forcing and why not to use brain wallets <http://www.fastcompany.com/3056651/researchers-find-a-crack-that-drains-supposedly-secure-bitcoin-wallets>`_
     * `Pyethsaletool <https://github.com/ethereum/pyethsaletool/blob/master/README.md>`_
     * `Account vs wallet <https://www.reddit.com/r/ethereum/comments/47j3r5/eli5_accounts_vs_wallet_contracts_on_mist/>`_
+    -->

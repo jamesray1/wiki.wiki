@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Ethereum Clients](#ethereum-clients)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Ethereum Clients
 
 - Geth (Go) [wiki](https://github.com/ethereum/go-ethereum/wiki), [repo](https://github.com/ethereum/go-ethereum)
@@ -7,6 +15,6 @@
 - [py-evm (Python, has a sharding implementation under development)](https://github.com/ethereum/py-evm), a full client (near completion as of late April 2018) developed from Py-ethereum.
 - [ethereumjs-vm repo (Javascript)](https://github.com/ethereumjs/ethereumjs-vm)
 - [EWasm](https://github.com/ethereum/wiki/wiki/EWasm-compendium)
-- [Sharding implementations](https://github.com/ethereum/wiki/wiki/Sharding-introduction-and-R&D#implementations)
+- [Sharding implementations](https://github.com/ethereum/wiki/wiki/Sharding-introduction-R&D-compendium#implementations)
 - [Harmony/ethereumj (Java)](https://github.com/ethereum/ethereumj)
 - other projects: e.g. https://github.com/ethereum, https://github.com/paritytech, and https://github.com/ethereumjs.
